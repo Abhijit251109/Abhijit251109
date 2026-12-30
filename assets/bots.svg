@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Null, Pixel and Glitch, Abhijit's three desktop bots">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+    <style>
+      text{font-family:'Segoe UI',Verdana,sans-serif}
+      .bob1{animation:bob 2.6s ease-in-out infinite alternate}
+      .bob2{animation:bob 3.1s ease-in-out .4s infinite alternate}
+      .bob3{animation:bob 2.2s ease-in-out .8s infinite alternate}
+      @keyframes bob{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+      .wave{transform-origin:0 0;animation:wave 1.6s ease-in-out infinite alternate}
+      @keyframes wave{from{transform:rotate(-8deg)}to{transform:rotate(22deg)}}
+      .blink{animation:blink 4s infinite;transform-origin:center;transform-box:fill-box}
+      @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+      .heart{animation:rise 3.6s ease-in infinite;opacity:0}
+      .h2{animation-delay:1.2s}.h3{animation-delay:2.3s}
+      @keyframes rise{0%{transform:translateY(0);opacity:0}18%{opacity:1}100%{transform:translateY(-64px);opacity:0}}
+      .glitch{animation:gl 3.8s steps(1) infinite}
+      @keyframes gl{0%,88%,100%{transform:translate(0,0)}90%{transform:translate(-4px,1px)}93%{transform:translate(4px,-1px)}96%{transform:translate(-2px,0)}}
+      .shadow{fill:#000;opacity:.35}
+    </style>
+  </defs>
+  <rect width="900" height="300" rx="24" fill="url(#bg)"/>
+  <circle cx="80" cy="44" r="2" fill="#fff" opacity=".8"/><circle cx="820" cy="38" r="2.4" fill="#fff" opacity=".7"/>
+  <circle cx="450" cy="30" r="1.8" fill="#fff" opacity=".6"/><circle cx="240" cy="66" r="1.6" fill="#fff" opacity=".6"/><circle cx="660" cy="58" r="1.7" fill="#fff" opacity=".7"/>
+  <text x="450" y="52" text-anchor="middle" font-size="27" font-weight="800" fill="#e0e7ff">my desktop crew</text>
+  <ellipse class="shadow" cx="210" cy="258" rx="66" ry="10"/><ellipse class="shadow" cx="450" cy="258" rx="66" ry="10"/><ellipse class="shadow" cx="690" cy="258" rx="66" ry="10"/>
+
+  <!-- NULL : black, red face, hemispherical ears -->
+  <g transform="translate(210,150)"><g class="bob1">
+    <path d="M-52 -62 a26 26 0 0 1 52 0 z" fill="#111"/><path d="M0 -62 a26 26 0 0 1 52 0 z" fill="#111" transform="translate(0,0)"/>
+    <rect x="-58" y="-62" width="116" height="118" rx="30" fill="#111827" stroke="#374151" stroke-width="2"/>
+    <rect x="-42" y="-38" width="84" height="52" rx="16" fill="#000"/>
+    <text class="blink" x="0" y="-4" text-anchor="middle" font-size="21" font-weight="700" fill="#ef4444" font-family="Consolas,monospace">_null_:)</text>
+    <g transform="translate(58,-6)"><g class="wave"><rect x="-4" y="-34" width="17" height="40" rx="8" fill="#111827" stroke="#374151"/></g></g>
+    <rect x="-74" y="-6" width="17" height="40" rx="8" fill="#111827" stroke="#374151"/>
+    <rect x="-34" y="56" width="20" height="30" rx="9" fill="#111827" stroke="#374151"/><rect x="14" y="56" width="20" height="30" rx="9" fill="#111827" stroke="#374151"/>
+    <text x="0" y="122" text-anchor="middle" font-size="19" font-weight="800" fill="#fca5a5">Null</text>
+    <text x="0" y="144" text-anchor="middle" font-size="13" fill="#a5b4fc">the original · on startup</text>
+  </g></g>
+  <text class="heart" x="282" y="128" font-size="22" fill="#f87171">♥</text>
+
+  <!-- PIXEL : purple -->
+  <g transform="translate(450,150)"><g class="bob2">
+    <line x1="0" y1="-62" x2="0" y2="-88" stroke="#a78bfa" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-94" r="8" fill="#c4b5fd"/>
+    <rect x="-58" y="-62" width="116" height="118" rx="30" fill="#4c1d95" stroke="#a78bfa" stroke-width="2"/>
+    <rect x="-44" y="-38" width="88" height="52" rx="16" fill="#1e1033"/>
+    <text class="blink" x="0" y="-4" text-anchor="middle" font-size="19" font-weight="700" fill="#c4b5fd" font-family="Consolas,monospace">_pixel_:)</text>
+    <rect x="58" y="-6" width="17" height="40" rx="8" fill="#4c1d95" stroke="#a78bfa"/>
+    <rect x="-75" y="-6" width="17" height="40" rx="8" fill="#4c1d95" stroke="#a78bfa"/>
+    <rect x="-34" y="56" width="20" height="30" rx="9" fill="#4c1d95" stroke="#a78bfa"/><rect x="14" y="56" width="20" height="30" rx="9" fill="#4c1d95" stroke="#a78bfa"/>
+    <circle cx="-30" cy="34" r="5" fill="#f9a8d4" opacity=".8"/><circle cx="30" cy="34" r="5" fill="#f9a8d4" opacity=".8"/>
+    <text x="0" y="122" text-anchor="middle" font-size="19" font-weight="800" fill="#c4b5fd">Pixel</text>
+    <text x="0" y="144" text-anchor="middle" font-size="13" fill="#a5b4fc">the purple one</text>
+  </g></g>
+  <text class="heart h2" x="522" y="128" font-size="20" fill="#c4b5fd">♥</text>
+
+  <!-- GLITCH : green -->
+  <g transform="translate(690,150)"><g class="bob3"><g class="glitch">
+    <path d="M-40 -62 l14 -22 l14 22 z" fill="#052e16" stroke="#22c55e" stroke-width="2"/><path d="M12 -62 l14 -22 l14 22 z" fill="#052e16" stroke="#22c55e" stroke-width="2"/>
+    <rect x="-58" y="-62" width="116" height="118" rx="18" fill="#052e16" stroke="#22c55e" stroke-width="2"/>
+    <rect x="-46" y="-38" width="92" height="52" rx="10" fill="#02120a"/>
+    <text class="blink" x="0" y="-4" text-anchor="middle" font-size="19" font-weight="700" fill="#4ade80" font-family="Consolas,monospace">0xGLITCH</text>
+    <rect x="58" y="-6" width="17" height="40" rx="6" fill="#052e16" stroke="#22c55e"/>
+    <rect x="-75" y="-6" width="17" height="40" rx="6" fill="#052e16" stroke="#22c55e"/>
+    <rect x="-34" y="56" width="20" height="30" rx="6" fill="#052e16" stroke="#22c55e"/><rect x="14" y="56" width="20" height="30" rx="6" fill="#052e16" stroke="#22c55e"/>
+    <rect x="-38" y="28" width="26" height="5" fill="#22c55e" opacity=".55"/><rect x="16" y="38" width="20" height="5" fill="#22c55e" opacity=".4"/>
+    <text x="0" y="122" text-anchor="middle" font-size="19" font-weight="800" fill="#4ade80">Glitch</text>
+    <text x="0" y="144" text-anchor="middle" font-size="13" fill="#a5b4fc">0x chaos, friendly</text>
+  </g></g></g>
+  <text class="heart h3" x="762" y="128" font-size="20" fill="#4ade80">♥</text>
+</svg>

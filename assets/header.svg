@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Abhijit Singh — Class 10 student developer from India building web apps and security tools, with a colourful periodic table">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b24"/><stop offset=".55" stop-color="#141038"/><stop offset="1" stop-color="#2b1055"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/><stop offset=".5" stop-color="#c4b5fd"/><stop offset="1" stop-color="#f9a8d4"/>
+      <animate attributeName="x1" values="0;0.4;0" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;1.4;1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="neb1"><stop offset="0" stop-color="#7c3aed" stop-opacity=".55"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <radialGradient id="neb2"><stop offset="0" stop-color="#0ea5e9" stop-opacity=".45"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+    <style>
+      .star{fill:#fff}.tw{animation:tw 2.4s ease-in-out infinite alternate}.tw2{animation:tw 3.4s ease-in-out infinite alternate-reverse}.tw3{animation:tw 1.7s ease-in-out infinite alternate}
+      @keyframes tw{from{opacity:.15}to{opacity:1}}
+      .shoot{animation:shoot 7s linear infinite;opacity:0}
+      @keyframes shoot{0%,72%{transform:translate(0,0);opacity:0}76%{opacity:1}88%,100%{transform:translate(-340px,130px);opacity:0}}
+      .float{animation:float 5s ease-in-out infinite alternate}
+      @keyframes float{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+      .orbit{transform-origin:842px 46px;animation:spin 14s linear infinite}
+      .tile{animation:tileGlow 2.8s ease-in-out infinite alternate}
+      @keyframes tileGlow{from{opacity:.72}to{opacity:1}}
+      .ptFloat{animation:float 6s ease-in-out infinite alternate}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      text{font-family:'Segoe UI',Verdana,sans-serif}
+    </style>
+  </defs>
+  <rect width="900" height="280" rx="24" fill="url(#bg)"/>
+  <ellipse cx="180" cy="60" rx="260" ry="120" fill="url(#neb1)"/>
+  <ellipse cx="740" cy="230" rx="300" ry="130" fill="url(#neb2)"/>
+  <!-- stars -->
+  <g>
+    <circle class="star tw" cx="60" cy="40" r="2"/><circle class="star tw2" cx="140" cy="90" r="1.6"/><circle class="star tw3" cx="220" cy="34" r="2.4"/>
+    <circle class="star tw" cx="310" cy="70" r="1.5"/><circle class="star tw2" cx="400" cy="30" r="2"/><circle class="star tw3" cx="480" cy="84" r="1.6"/>
+    <circle class="star tw" cx="560" cy="36" r="2.2"/><circle class="star tw2" cx="640" cy="76" r="1.5"/><circle class="star tw3" cx="720" cy="30" r="2"/>
+    <circle class="star tw" cx="830" cy="150" r="1.8"/><circle class="star tw2" cx="90" cy="200" r="1.7"/><circle class="star tw3" cx="180" cy="240" r="2.1"/>
+    <circle class="star tw" cx="700" cy="238" r="1.6"/><circle class="star tw2" cx="850" cy="60" r="2.3"/><circle class="star tw3" cx="40" cy="130" r="1.5"/>
+    <path class="star tw2" d="M812 124l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z"/>
+    <path class="star tw" d="M120 150l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+  </g>
+  <g class="shoot"><line x1="860" y1="30" x2="790" y2="58" stroke="#bae6fd" stroke-width="3" stroke-linecap="round"/><circle cx="788" cy="59" r="4" fill="#fff"/></g>
+  <!-- planet + orbit -->
+  <g class="float">
+    <circle cx="842" cy="46" r="21" fill="#312e81"/><circle cx="834" cy="38" r="21" fill="#6366f1" opacity=".55"/>
+    <ellipse cx="842" cy="46" rx="36" ry="9" fill="none" stroke="#a5b4fc" stroke-width="2.5" opacity=".8" transform="rotate(-16 842 46)"/>
+  </g>
+  <g class="orbit"><circle cx="878" cy="46" r="4" fill="#f9a8d4"/></g>
+  <!-- periodic table, side panel -->
+  <g class="ptFloat">
+    <rect x="18" y="26" width="208" height="228" rx="16" fill="#0b1026" fill-opacity=".62" stroke="#818cf8" stroke-opacity=".75" stroke-width="1.5"/>
+    <text x="122" y="50" text-anchor="middle" font-size="12.5" font-weight="800" letter-spacing="2" fill="#c7d2fe">PERIODIC TABLE</text>
+    <g class="tile" style="animation-delay:0.00s"><rect x="31" y="66" width="27" height="27" rx="5" fill="#f472b6" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="34" y="75" font-size="6.5" font-weight="700" fill="#1e1b4b">1</text><text x="44.5" y="87" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">H</text></g>
+    <g class="tile" style="animation-delay:0.28s"><rect x="62" y="66" width="27" height="27" rx="5" fill="#fb923c" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="65" y="75" font-size="6.5" font-weight="700" fill="#1e1b4b">2</text><text x="75.5" y="87" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">He</text></g>
+    <g class="tile" style="animation-delay:0.56s"><rect x="93" y="66" width="27" height="27" rx="5" fill="#facc15" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="96" y="75" font-size="6.5" font-weight="700" fill="#1e1b4b">3</text><text x="106.5" y="87" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Li</text></g>
+    <g class="tile" style="animation-delay:0.84s"><rect x="124" y="66" width="27" height="27" rx="5" fill="#4ade80" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="127" y="75" font-size="6.5" font-weight="700" fill="#1e1b4b">4</text><text x="137.5" y="87" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Be</text></g>
+    <g class="tile" style="animation-delay:1.12s"><rect x="155" y="66" width="27" height="27" rx="5" fill="#22d3ee" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="158" y="75" font-size="6.5" font-weight="700" fill="#1e1b4b">5</text><text x="168.5" y="87" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">B</text></g>
+    <g class="tile" style="animation-delay:1.40s"><rect x="186" y="66" width="27" height="27" rx="5" fill="#a78bfa" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="189" y="75" font-size="6.5" font-weight="700" fill="#1e1b4b">6</text><text x="199.5" y="87" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">C</text></g>
+    <g class="tile" style="animation-delay:1.68s"><rect x="31" y="97" width="27" height="27" rx="5" fill="#facc15" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="34" y="106" font-size="6.5" font-weight="700" fill="#1e1b4b">7</text><text x="44.5" y="118" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">N</text></g>
+    <g class="tile" style="animation-delay:1.96s"><rect x="62" y="97" width="27" height="27" rx="5" fill="#4ade80" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="65" y="106" font-size="6.5" font-weight="700" fill="#1e1b4b">8</text><text x="75.5" y="118" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">O</text></g>
+    <g class="tile" style="animation-delay:2.24s"><rect x="93" y="97" width="27" height="27" rx="5" fill="#22d3ee" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="96" y="106" font-size="6.5" font-weight="700" fill="#1e1b4b">9</text><text x="106.5" y="118" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">F</text></g>
+    <g class="tile" style="animation-delay:2.52s"><rect x="124" y="97" width="27" height="27" rx="5" fill="#a78bfa" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="127" y="106" font-size="6.5" font-weight="700" fill="#1e1b4b">10</text><text x="137.5" y="118" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Ne</text></g>
+    <g class="tile" style="animation-delay:0.00s"><rect x="155" y="97" width="27" height="27" rx="5" fill="#fb7185" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="158" y="106" font-size="6.5" font-weight="700" fill="#1e1b4b">11</text><text x="168.5" y="118" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Na</text></g>
+    <g class="tile" style="animation-delay:0.28s"><rect x="186" y="97" width="27" height="27" rx="5" fill="#fbbf24" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="189" y="106" font-size="6.5" font-weight="700" fill="#1e1b4b">12</text><text x="199.5" y="118" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Mg</text></g>
+    <g class="tile" style="animation-delay:0.56s"><rect x="31" y="128" width="27" height="27" rx="5" fill="#22d3ee" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="34" y="137" font-size="6.5" font-weight="700" fill="#1e1b4b">13</text><text x="44.5" y="149" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Al</text></g>
+    <g class="tile" style="animation-delay:0.84s"><rect x="62" y="128" width="27" height="27" rx="5" fill="#a78bfa" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="65" y="137" font-size="6.5" font-weight="700" fill="#1e1b4b">14</text><text x="75.5" y="149" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Si</text></g>
+    <g class="tile" style="animation-delay:1.12s"><rect x="93" y="128" width="27" height="27" rx="5" fill="#fb7185" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="96" y="137" font-size="6.5" font-weight="700" fill="#1e1b4b">15</text><text x="106.5" y="149" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">P</text></g>
+    <g class="tile" style="animation-delay:1.40s"><rect x="124" y="128" width="27" height="27" rx="5" fill="#fbbf24" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="127" y="137" font-size="6.5" font-weight="700" fill="#1e1b4b">16</text><text x="137.5" y="149" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">S</text></g>
+    <g class="tile" style="animation-delay:1.68s"><rect x="155" y="128" width="27" height="27" rx="5" fill="#a3e635" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="158" y="137" font-size="6.5" font-weight="700" fill="#1e1b4b">17</text><text x="168.5" y="149" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Cl</text></g>
+    <g class="tile" style="animation-delay:1.96s"><rect x="186" y="128" width="27" height="27" rx="5" fill="#34d399" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="189" y="137" font-size="6.5" font-weight="700" fill="#1e1b4b">18</text><text x="199.5" y="149" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Ar</text></g>
+    <g class="tile" style="animation-delay:2.24s"><rect x="31" y="159" width="27" height="27" rx="5" fill="#fb7185" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="34" y="168" font-size="6.5" font-weight="700" fill="#1e1b4b">19</text><text x="44.5" y="180" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">K</text></g>
+    <g class="tile" style="animation-delay:2.52s"><rect x="62" y="159" width="27" height="27" rx="5" fill="#fbbf24" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="65" y="168" font-size="6.5" font-weight="700" fill="#1e1b4b">20</text><text x="75.5" y="180" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Ca</text></g>
+    <g class="tile" style="animation-delay:0.00s"><rect x="93" y="159" width="27" height="27" rx="5" fill="#a3e635" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="96" y="168" font-size="6.5" font-weight="700" fill="#1e1b4b">21</text><text x="106.5" y="180" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Sc</text></g>
+    <g class="tile" style="animation-delay:0.28s"><rect x="124" y="159" width="27" height="27" rx="5" fill="#34d399" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="127" y="168" font-size="6.5" font-weight="700" fill="#1e1b4b">22</text><text x="137.5" y="180" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Ti</text></g>
+    <g class="tile" style="animation-delay:0.56s"><rect x="155" y="159" width="27" height="27" rx="5" fill="#38bdf8" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="158" y="168" font-size="6.5" font-weight="700" fill="#1e1b4b">23</text><text x="168.5" y="180" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">V</text></g>
+    <g class="tile" style="animation-delay:0.84s"><rect x="186" y="159" width="27" height="27" rx="5" fill="#e879f9" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="189" y="168" font-size="6.5" font-weight="700" fill="#1e1b4b">24</text><text x="199.5" y="180" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Cr</text></g>
+    <g class="tile" style="animation-delay:1.12s"><rect x="31" y="190" width="27" height="27" rx="5" fill="#a3e635" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="34" y="199" font-size="6.5" font-weight="700" fill="#1e1b4b">25</text><text x="44.5" y="211" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Mn</text></g>
+    <g class="tile" style="animation-delay:1.40s"><rect x="62" y="190" width="27" height="27" rx="5" fill="#34d399" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="65" y="199" font-size="6.5" font-weight="700" fill="#1e1b4b">26</text><text x="75.5" y="211" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Fe</text></g>
+    <g class="tile" style="animation-delay:1.68s"><rect x="93" y="190" width="27" height="27" rx="5" fill="#38bdf8" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="96" y="199" font-size="6.5" font-weight="700" fill="#1e1b4b">27</text><text x="106.5" y="211" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Co</text></g>
+    <g class="tile" style="animation-delay:1.96s"><rect x="124" y="190" width="27" height="27" rx="5" fill="#e879f9" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="127" y="199" font-size="6.5" font-weight="700" fill="#1e1b4b">28</text><text x="137.5" y="211" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Ni</text></g>
+    <g class="tile" style="animation-delay:2.24s"><rect x="155" y="190" width="27" height="27" rx="5" fill="#f472b6" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="158" y="199" font-size="6.5" font-weight="700" fill="#1e1b4b">29</text><text x="168.5" y="211" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Cu</text></g>
+    <g class="tile" style="animation-delay:2.52s"><rect x="186" y="190" width="27" height="27" rx="5" fill="#fb923c" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".55"/><text x="189" y="199" font-size="6.5" font-weight="700" fill="#1e1b4b">30</text><text x="199.5" y="211" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">Zn</text></g>
+    <text x="122" y="241" text-anchor="middle" font-size="11" fill="#a5b4fc">my 3D periodic table project</text>
+  </g>
+  <text x="562" y="100" text-anchor="middle" font-size="45" font-weight="800" fill="url(#name)">Hiii! I'm Abhijit Singh</text>
+  <text x="562" y="144" text-anchor="middle" font-size="22" fill="#e0e7ff">Class 10 student developer · India</text>
+  <text x="562" y="180" text-anchor="middle" font-size="19" fill="#a5b4fc">Building web apps &amp; security tools</text>
+  <text x="562" y="206" text-anchor="middle" font-size="16" fill="#7dd3fc">JS · Python · Supabase</text>
+  <g font-size="15" font-weight="700">
+    <rect x="380" y="222" width="104" height="32" rx="16" fill="#1e1b4b" stroke="#818cf8"/><text x="432" y="243" text-anchor="middle" fill="#c7d2fe">Web</text>
+    <rect x="498" y="222" width="128" height="32" rx="16" fill="#1e1b4b" stroke="#f472b6"/><text x="562" y="243" text-anchor="middle" fill="#fbcfe8">Security</text>
+    <rect x="640" y="222" width="104" height="32" rx="16" fill="#1e1b4b" stroke="#38bdf8"/><text x="692" y="243" text-anchor="middle" fill="#bae6fd">AI fun</text>
+  </g>
+</svg>
